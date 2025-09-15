@@ -1,0 +1,77 @@
+{
+  "project_info": {
+    "project_number": "584043467602",
+    "firebase_url": "https://estate-beat-vr-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "estate-beat-vr",
+    "storage_bucket": "estate-beat-vr.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:584043467602:android:76df11786d1e2bb833e08b",
+        "android_client_info": {
+          "package_name": "com.ebroker.wrteam"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "584043467602-61sst903kvobaqenn5gsh3l88smlapba.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDXw8B8_O7KAI-QZ_xVtbH3nC4IsJtciL0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "584043467602-61sst903kvobaqenn5gsh3l88smlapba.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:584043467602:android:ba6fffc7e1eb295533e08b",
+        "android_client_info": {
+          "package_name": "com.estatebeat.vr"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "584043467602-lua3bbrsclt53rsgog4908r1j90abfn0.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.estatebeat.vr",
+            "certificate_hash": "4dfd8bcd3d2d0957d024eb3eb0e6f1c94e28381b"
+          }
+        },
+        {
+          "client_id": "584043467602-61sst903kvobaqenn5gsh3l88smlapba.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDXw8B8_O7KAI-QZ_xVtbH3nC4IsJtciL0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "584043467602-61sst903kvobaqenn5gsh3l88smlapba.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
